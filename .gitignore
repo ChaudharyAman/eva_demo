@@ -1,0 +1,47 @@
+ChatGPT said:
+If you mean a .gitignore file, here’s a good general-purpose one:
+
+# Dependencies
+node_modules/
+vendor/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Build / output
+dist/
+build/
+out/
+coverage/
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Secrets / credentials
+*.pem
+*.key
+credentials.json
+
+# Cache
+.cache/
+.npm/
+.eslintcache
+
